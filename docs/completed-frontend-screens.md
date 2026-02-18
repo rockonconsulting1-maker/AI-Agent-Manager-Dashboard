@@ -4,7 +4,11 @@ This document tracks all frontend screens created using Stitch MCP. Each entry i
 
 | Screen Name | Category | Stitch Link | Completed Date | Key Components & Notes |
 |-------------|----------|-------------|----------------|------------------------|
-| *Placeholder* | *N/A* | *[link]* | *YYYY-MM-DD* | *Initial setup pending first generation...* |
+| Mobile Projects Management Page | Project-Specific | [Link](https://stitch.withgoogle.com/share/projects/3955604268850305235/screens/cdd5b5305a98412b82727d16e543c3a1) | 2026-02-19 | Grid/list toggle, 300px cards, Success green progress bars (#28A745), agent badges, secondary export button (#6C757D), 8px border-radius. |
+| Mobile Project Details Subpage | Project-Specific | [Link](https://stitch.withgoogle.com/share/projects/3955604268850305235/screens/de12f1cb1524446ca985af1b1331beaa) | 2026-02-19 | 24px heading, Overview/Summary tabs, task/agent mini-charts using primary/success/warning/error palette, real-time indicator. |
+| Edit Project Mobile Modal | Project-Specific | [Link](https://stitch.withgoogle.com/share/projects/3955604268850305235/screens/5e6adabe49174056b0a4c7994f66d833) | 2026-02-19 | Form with 14px labels, required validation (#DC3545), primary save button (#007BFF), Inter font, 8px border-radius. |
+| Archive or Delete Project Modal | Project-Specific | [Link](https://stitch.withgoogle.com/share/projects/3955604268850305235/screens/6a524018bced4155bd73b4752801edc3) | 2026-02-19 | 24px heading, clear warning text, error red delete button (#DC3545), secondary archive button (#6C757D), 8px border-radius. |
+| Assign Agent Mobile Modal | Project-Specific | [Link](https://stitch.withgoogle.com/share/projects/3955604268850305235/screens/c6c43d848f484429b1b3b7f1dc939530) | 2026-02-19 | Searchable dropdown with agent avatars, primary blue highlights (#007BFF), 8px border-radius, accessible keyboard navigation. |
 
 ---
 
