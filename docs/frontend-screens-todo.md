@@ -27,8 +27,8 @@
 - [ ] **Project Settings** (Billing, integrations configuration, access control)
 
 ## 🤖 AI Agents-Specific Pages
-- [ ] **Agents Overview** (Active agents status, performance metrics, usage tracking)
-- [ ] **Agent Profile / Settings** (Configuration, personality settings, assigned projects)
+- [x] **Agents Overview** (Completed via Stitch on 2026-02-18) (Active agents status, performance metrics, usage tracking)
+- [x] **Agent Profile / Settings** (Completed via Stitch on 2026-02-18) (Configuration, personality settings, assigned projects)
     - [ ] Modal: **Human-in-the-Loop Override** (Approve or modify agent-proposed actions)
 - [ ] **Usage & Billing Tracker** (Task count tracking against 15/100 limits)
 
