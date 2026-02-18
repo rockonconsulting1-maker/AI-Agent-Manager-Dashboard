@@ -13,7 +13,7 @@
 - [ ] Design and implement **Global Footer** (Status indicators, Quick links, Versioning)
 
 ## 🏠 Main Dashboard Pages
-- [ ] **Main Dashboard Overview** (Summary cards for active agents, tasks, and project health charts)
+- [x] **Main Dashboard Overview** (Summary cards for active agents, tasks, and project health charts)
     - [ ] Modal: **Daily Briefing Summary** (Detailed view of the 6 AM routine results)
 - [ ] **Tasks View** (Kanban board or List view of all tasks across projects)
     - [ ] Modal: **Task Detail View** (Sub-tasks, comments, activity log)
@@ -22,15 +22,15 @@
 
 ## 📁 Project-Specific Pages
 - [ ] **Projects List** (Grid view of all active and archived projects)
-    - [ ] Modal: **Create New Project** (Name, description, client info, integrations)
+    - [x] Modal: **Create New Project** (Name, description, client info, integrations)
 - [ ] **Project Detail Dashboard** (Project-specific metrics, team members, and timelines)
 - [ ] **Project Settings** (Billing, integrations configuration, access control)
 
 ## 🤖 AI Agents-Specific Pages
 - [ ] **Agents Overview** (Active agents status, performance metrics, usage tracking)
 - [ ] **Agent Profile / Settings** (Configuration, personality settings, assigned projects)
-    - [ ] Modal: **Human-in-the-Loop Override** (Approve or modify agent-proposed actions)
-- [ ] **Usage & Billing Tracker** (Task count tracking against 15/100 limits)
+    - [x] Modal: **Human-in-the-Loop Override** (Approve or modify agent-proposed actions)
+- [x] **Usage & Billing Tracker** (Task count tracking against 15/100 limits)
 
 ## 🛠️ AI Agents Sub-Agents and Skills Library
 - [ ] **Sub-Agents Management** (Hierarchy view of agents and their sub-agents)

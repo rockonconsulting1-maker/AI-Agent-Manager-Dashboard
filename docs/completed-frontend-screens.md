@@ -4,7 +4,10 @@ This document tracks all frontend screens created using Stitch MCP. Each entry i
 
 | Screen Name | Category | Stitch Link | Completed Date | Key Components & Notes |
 |-------------|----------|-------------|----------------|------------------------|
-| *Placeholder* | *N/A* | *[link]* | *YYYY-MM-DD* | *Initial setup pending first generation...* |
+| Mobile Dashboard Home Overview | Main Dashboard | [Link](https://stitch.withgoogle.com/p/3955604268850305235/s/b1cd7d7d1d94458f8ee7d46172c22653) | 2026-02-18 | Summary cards (mobile:1, tablet:2, desktop:4), Task completion chart (300px, primary/success colors), Activity feed, and global header integration. |
+| Create Project Mobile Modal | Project-Specific | [Link](https://stitch.withgoogle.com/p/3955604268850305235/s/40275bde84a74aceb61b3ea64b580710) | 2026-02-18 | 500px width modal with Name, Description, Repo Link, and Agent Plan fields; uses Primary/Secondary button styles and Inter font. |
+| Quick Agent Response Modal | AI Agents-Specific | [Link](https://stitch.withgoogle.com/p/3955604268850305235/s/aa1897e32fb94fd5bde1c4400132a35b) | 2026-02-18 | "Respond to Agent" pop-up with 5-row textarea for quick approvals; uses Error color (#DC3545) for validation and Secondary button for cancel. |
+| Usage Limit Alerts | AI Agents-Specific | [Link](https://stitch.withgoogle.com/p/3955604268850305235/s/372d6bd3a5784b1196b51a022a4b9d10) | 2026-02-18 | Pop-up with Overage (Error red) and Warning (Yellow) variants, plan badges, and Upgrade/Reschedule action buttons. |
 
 ---
 
