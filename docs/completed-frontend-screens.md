@@ -4,7 +4,11 @@ This document tracks all frontend screens created using Stitch MCP. Each entry i
 
 | Screen Name | Category | Stitch Link | Completed Date | Key Components & Notes |
 |-------------|----------|-------------|----------------|------------------------|
-| *Placeholder* | *N/A* | *[link]* | *YYYY-MM-DD* | *Initial setup pending first generation...* |
+| Tasks Management List | Main Dashboard | https://stitch.withgoogle.com/share/3955604268850305235/f453f85986874134beba0236954d53cf | 2026-02-18 | Responsive table with status colors (pending: yellow, completed: green), expandable rows, and inline editing. Uses Inter font and 8px border-radius. |
+| Create Task Mobile Modal | Main Dashboard | https://stitch.withgoogle.com/share/3955604268850305235/dc73c5f4ea384c339b6cb97406144eca | 2026-02-18 | Modal form with date picker and validation. Uses PRIMARY_COLOR #007BFF and BUTTON_STYLES. |
+| Edit Task with History Log Modal | Main Dashboard | https://stitch.withgoogle.com/share/3955604268850305235/2b3abe6fa56b4d65830c7e480915098e | 2026-02-18 | Edit form including a 5-item history log in SECONDARY_COLOR #6C757D. Maintains consistent modal styling and accessibility. |
+| Stop or Reschedule Task Modal | Main Dashboard | https://stitch.withgoogle.com/share/3955604268850305235/15e27354b5bb46a3be1efe7ffdd6ba3b | 2026-02-18 | Calendar-themed modal for task lifecycle management. Features a segmented control and light-themed calendar picker. |
+| Approve Task Confirmation Modal | AI Agents-Specific | https://stitch.withgoogle.com/share/3955604268850305235/46744098284549bda2feb21fd6bc4f66 | 2026-02-18 | Simple Yes/No confirmation for task execution. Uses PRIMARY_COLOR and SECONDARY_COLOR for clear action buttons. |
 
 ---
 
