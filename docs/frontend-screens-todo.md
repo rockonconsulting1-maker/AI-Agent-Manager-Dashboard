@@ -8,9 +8,9 @@
 ---
 
 ## 🌍 Global Elements
-- [ ] Design and implement **Global Navigation Header** (Search, Notifications, User Profile, Theme Toggle)
-- [ ] Design and implement **Primary Sidebar** (App logo, Main navigation links, Project switcher)
-- [ ] Design and implement **Global Footer** (Status indicators, Quick links, Versioning)
+- [x] Design and implement **Global Navigation Header** (Search, Notifications, User Profile, Theme Toggle)
+- [x] Design and implement **Primary Sidebar** (App logo, Main navigation links, Project switcher)
+- [x] Design and implement **Global Footer** (Status indicators, Quick links, Versioning)
 
 ## 🏠 Main Dashboard Pages
 - [ ] **Main Dashboard Overview** (Summary cards for active agents, tasks, and project health charts)
@@ -21,14 +21,14 @@
 - [ ] **Notifications Center** (Activity feed, alerts, and system messages)
 
 ## 📁 Project-Specific Pages
-- [ ] **Projects List** (Grid view of all active and archived projects)
+- [x] **Projects List** (Grid view of all active and archived projects) - Completed Archive Page
     - [ ] Modal: **Create New Project** (Name, description, client info, integrations)
 - [ ] **Project Detail Dashboard** (Project-specific metrics, team members, and timelines)
 - [ ] **Project Settings** (Billing, integrations configuration, access control)
 
 ## 🤖 AI Agents-Specific Pages
-- [ ] **Agents Overview** (Active agents status, performance metrics, usage tracking)
-- [ ] **Agent Profile / Settings** (Configuration, personality settings, assigned projects)
+- [x] **Agents Overview** (Completed Details/Agenda Page) (Active agents status, performance metrics, usage tracking)
+- [x] **Agent Profile / Settings** (Completed: General, Env Vars, API Keys via Stitch) (Configuration, personality settings, assigned projects)
     - [ ] Modal: **Human-in-the-Loop Override** (Approve or modify agent-proposed actions)
 - [ ] **Usage & Billing Tracker** (Task count tracking against 15/100 limits)
 
@@ -42,3 +42,8 @@
 ---
 
 > *Note: This list is dynamic and will be updated as the project evolves.*
+
+
+### Modals Completed on 2026-02-19:
+- [x] Edit Document Modal
+- [x] Reopen Task Modal
