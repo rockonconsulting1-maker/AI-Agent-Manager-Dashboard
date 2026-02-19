@@ -4,7 +4,11 @@ This document tracks all frontend screens created using Stitch MCP. Each entry i
 
 | Screen Name | Category | Stitch Link | Completed Date | Key Components & Notes |
 |-------------|----------|-------------|----------------|------------------------|
-| *Placeholder* | *N/A* | *[link]* | *YYYY-MM-DD* | *Initial setup pending first generation...* |
+| Project Team & Sub-Agent Grid | AI Agents-Specific | https://stitch.withgoogle.com/share/3955604268850305235/bbce243a9cf640c08bef49d81026c989 | 2026-02-19 | Searchable 250px profile cards with mini-performance charts and grid layout. |
+| Create Sub-Agent Mobile Modal | AI Agents-Specific | https://stitch.withgoogle.com/share/3955604268850305235/23ed65556bc244f9b2808c2aae17c690 | 2026-02-19 | Category selection (Dev/Marketing) and skills assignment form with validation. |
+| Edit Sub-Agent Mobile Modal | AI Agents-Specific | https://stitch.withgoogle.com/share/3955604268850305235/5cd4905c6aea4a18a328b3524ba7d284 | 2026-02-19 | Objectives textarea and skills multi-select form with primary/secondary actions. |
+| Project Task List Management Page | Main Dashboard | https://stitch.withgoogle.com/share/3955604268850305235/de3b5523bd4f4052a97df21d82f3fd4e | 2026-02-19 | Striped table with grouping (sub-agent/priority), pagination, and status badges. |
+| Project Interactive Timeline Gantt Page | Project-Specific | https://stitch.withgoogle.com/share/3955604268850305235/8f10d7c9bd274e2380f585b0651bcd92 | 2026-02-19 | Gantt chart with dashed dependency lines, zoom controls, and chart palette usage. |
 
 ---
 
