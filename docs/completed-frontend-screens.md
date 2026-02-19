@@ -4,7 +4,9 @@ This document tracks all frontend screens created using Stitch MCP. Each entry i
 
 | Screen Name | Category | Stitch Link | Completed Date | Key Components & Notes |
 |-------------|----------|-------------|----------------|------------------------|
-| *Placeholder* | *N/A* | *[link]* | *YYYY-MM-DD* | *Initial setup pending first generation...* |
+| AI Agents Sub-Agents and Skills Library Page | AI Agents-Specific | https://stitch.withgoogle.com/share/3955604268850305235/8acd44f1f9f849c3a42d80e2687f060d | 2026-02-19 | Searchable accordion with 'Dev' open by default, 16px grid gap, primary blue buttons (#007BFF). |
+| Create Custom Sub-Agent/Skill Modal | AI Agents-Specific | https://stitch.withgoogle.com/share/3955604268850305235/bb9e866fe7194309b0d6e9ae74ffe9c5 | 2026-02-19 | Form with category dropdown and validation styling, 8px radius, primary/secondary buttons. |
+| Edit Agent Modal (shared) | AI Agents-Specific | https://stitch.withgoogle.com/share/3955604268850305235/fcab100885934b4cb3f93aaddfa5fe6c | 2026-02-19 | Profile updates and key=value environment variables management, Inter font, responsive modal. |
 
 ---
 
